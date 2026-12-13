@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Doce Maná — doçura que vem do céu. Pudins artesanais feitos com carinho.">
+    <title>Doce Maná | Pudins Artesanais</title>
+
+    <!-- Ícone que aparece na aba do navegador -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23f6e9d6'/%3E%3Cellipse cx='16' cy='7' rx='6' ry='1.8' fill='none' stroke='%238a4a1c' stroke-width='1.6'/%3E%3Cpath d='M9 12h14l-1.8 12a2 2 0 0 1-2 1.8h-6.4a2 2 0 0 1-2-1.8z' fill='%23e8b878'/%3E%3Cpath d='M9 12h14v3c-1.3 0-1.3 2.2-2.6 2.2S19.1 15 17.8 15s-1.3 2.6-2.6 2.6S13.9 15 12.6 15s-1.3 1.8-2.6 1.8z' fill='%238a4a1c'/%3E%3C/svg%3E">
+
+    <!-- Prévia quando o link é compartilhado (WhatsApp, Instagram, Facebook) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Doce Maná | Pudins Artesanais">
+    <meta property="og:description" content="Doçura que vem do céu. Pudins e doces artesanais feitos sob encomenda.">
+    <!-- PREENCHER quando o site estiver no ar: troque pelo endereço completo da imagem, ex.: https://seusite.com/imagens/banner-doce-mana.png -->
+    <meta property="og:image" content="imagens/banner-doce-mana.png">
+    <meta name="theme-color" content="#8a4a1c">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="pagina">
+        <div class="faixa-lateral" aria-hidden="true"></div>
+        <main class="conteudo">
+            <header class="cabecalho">
+                <nav class="navbar" aria-label="Navegação principal">
+                    <a class="marca" href="#inicio">
+                        <span class="marca-icone" aria-hidden="true">
+                            <svg viewBox="0 0 32 32" width="32" height="32">
+                                <ellipse cx="16" cy="5" rx="7" ry="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                                <path d="M8 12h16l-2 14a2 2 0 0 1-2 2h-8a2 2 0 0 1-2-2z" fill="currentColor" opacity=".25"/>
+                                <path d="M8 12h16v3c-1.5 0-1.5 2.5-3 2.5S19.5 15 18 15s-1.5 3-3 3-1.5-3-3-3-1.5 2-3 2z" fill="currentColor"/>
+                            </svg>
+                        </span>
+                        <span class="marca-nome">Doce Maná</span>
+                    </a>
+
+                    <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+                        <span></span><span></span><span></span>
+                    </button>
+
+                    <ul class="menu" id="menu-principal">
+                        <li><a href="#inicio" class="ativo">Início</a></li>
+                        <li><a href="#sobre">Sobre nós</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </nav>
+            </header>
+
+            <section class="hero" id="inicio">
+                <img
+                    class="banner"
+                    src="imagens/banner-doce-mana.png"
+                    alt="Doce Maná — Doçura que vem do céu."
+                    width="1920"
+                    height="600"
+                >
+            </section>
+
+            <section class="cardapio" id="cardapio" aria-labelledby="cardapio-titulo">
+                <div class="cardapio-topo">
+                    <span class="sobretitulo">Feitos à mão, com carinho</span>
+                    <h2 id="cardapio-titulo">Nosso Cardápio</h2>
+                    <p>Escolha o seu favorito. Todos os pudins são preparados artesanalmente e sob encomenda.</p>
+                </div>
+
+                <div class="categoria">
+                    <h3 class="categoria-titulo">
+                        <span>Pudins</span>
+                    </h3>
+
+                    <div class="produtos">
+                        <article class="produto">
+                            <div class="produto-foto">
+                                <img src="imagens/cardapio/pudim-tradicional.png" alt="Dois pudins tradicionais Doce Maná em copos com tampa dourada" width="360" height="450" loading="lazy">
+                            </div>
+                            <div class="produto-info">
+                                <h4>Pudim Tradicional</h4>
+                                <p>Pudim tradicional da Doce Maná</p>
+                            </div>
+                        </article>
+
+                        <article class="produto">
+                            <div class="produto-foto">
+                                <img src="imagens/cardapio/pudim-personalizado.png" alt="Pudim no copinho com tampa de tecido verde e laço de cetim" width="800" height="1000" loading="lazy">
+                                <span class="selo">Eventos</span>
+                            </div>
+                            <div class="produto-info">
+                                <h4>Pudim Personalizado</h4>
+                                <p>Tampa de tecido, com a personalização que você quiser. Perfeito para casamentos e festas.</p>
+                            </div>
+                        </article>
+
+                        <article class="produto">
+                            <div class="produto-foto">
+                                <img src="imagens/cardapio/pudim-de-coco.png" alt="Pudins de cocada cremosa em copos, com farofa de coco por cima" width="800" height="1000" loading="lazy">
+                            </div>
+                            <div class="produto-info">
+                                <h4>Pudim Cocada Cremosa</h4>
+                                <p>Cremoso e delicado, finalizado com coco queimado crocante e calda de caramelo.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="categoria categoria-natal" id="natal">
+                    <h3 class="categoria-titulo">
+                        <span>Exclusivos para o Natal</span>
+                    </h3>
+
+                    <div class="produtos">
+                        <article class="produto">
+                            <div class="produto-foto">
+                                <img src="imagens/cardapio/natal-biscoitos-artesanais.png" alt="Potes com biscoitos amanteigados em formato de flor, nas cores vermelho, verde e creme, com laço vermelho" width="800" height="1000" loading="lazy">
+                                <span class="selo">Natal</span>
+                            </div>
+                            <div class="produto-info">
+                                <h4>Biscoitos Artesanais</h4>
+                                <p>Biscoitos amanteigados em formato de flor, nas cores do Natal, no potinho com laço vermelho.</p>
+                            </div>
+                        </article>
+
+                        <article class="produto">
+                            <div class="produto-foto">
+                                <img src="imagens/cardapio/natal-mini-bolo-caseiro.png" alt="Mini bolo caseiro com cobertura branca decorada com folhas verdes e frutinhas vermelhas" width="800" height="1000" loading="lazy">
+                                <span class="selo">Natal</span>
+                            </div>
+                            <div class="produto-info">
+                                <h4>Mini Bolo Caseiro</h4>
+                                <p>Bolo caseiro com cobertura cremosa, decorado à mão com folhas e frutinhas natalinas.</p>
+                            </div>
+                        </article>
+
+                        <!-- Adicione aqui outros cartões de Natal (mesmo modelo dos de cima) -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== COMO ENCOMENDAR ===== -->
+            <section class="passos" id="como-encomendar" aria-labelledby="passos-titulo">
+                <div class="secao-topo">
+                    <span class="sobretitulo revelar">Simples e rápido</span>
+                    <h2 id="passos-titulo" class="revelar">Como encomendar</h2>
+                </div>
+
+                <ol class="passos-lista">
+                    <li class="passo revelar">
+                        <span class="passo-numero">1</span>
+                        <h3>Escolha seu doce</h3>
+                        <p>Dê uma olhadinha no cardápio e escolha seus favoritos.</p>
+                    </li>
+                    <li class="passo revelar">
+                        <span class="passo-numero">2</span>
+                        <h3>Fale com a gente</h3>
+                        <p>Chame no WhatsApp ou no Instagram informando o pedido e a quantidade.</p>
+                    </li>
+                    <li class="passo revelar">
+                        <span class="passo-numero">3</span>
+                        <h3>Combine a data</h3>
+                        <p>Acertamos juntos o dia e a forma de pagamento.</p>
+                    </li>
+                    <li class="passo revelar">
+                        <span class="passo-numero">4</span>
+                        <h3>É só aproveitar</h3>
+                        <p>Seu doce é preparado fresquinho, especialmente para você.</p>
+                    </li>
+                </ol>
+            </section>
+
+            <!-- ===== SOBRE NÓS ===== -->
+            <section class="sobre" id="sobre" aria-labelledby="sobre-titulo">
+                <div class="sobre-texto">
+                    <span class="sobretitulo revelar">Nossa história</span>
+                    <h2 id="sobre-titulo" class="revelar">Doçura feita com fé, carinho e tradição</h2>
+                    <p class="revelar">
+                        A Doce Maná nasceu na cozinha de casa, do amor por receitas de família e da vontade
+                        de levar um pouquinho de alegria para a mesa das pessoas. O que começou com alguns
+                        pudins para amigos e vizinhos virou um sonho que cresce a cada encomenda.
+                    </p>
+                    <p class="revelar">
+                        Cada doce é preparado artesanalmente, em pequenas quantidades, com ingredientes
+                        escolhidos com cuidado e aquele capricho que só quem faz com o coração tem. Do pudim
+                        tradicional às lembrancinhas personalizadas para casamentos e festas, nosso desejo é
+                        que cada colherada seja um momento especial.
+                    </p>
+                    <p class="revelar sobre-assinatura">Doçura que vem do céu.</p>
+                </div>
+
+                <ul class="valores">
+                    <li class="valor revelar">
+                        <span class="valor-icone" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="26" height="26"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7.5-4.6-9.5-9.3C1.2 8.4 3.3 5 6.8 5c2 0 3.5 1.1 5.2 3 1.7-1.9 3.2-3 5.2-3 3.5 0 5.6 3.4 4.3 6.7C19.5 16.4 12 21 12 21z"/></svg>
+                        </span>
+                        <div>
+                            <h3>Feito com amor</h3>
+                            <p>Receitas de família, preparadas com carinho em cada detalhe.</p>
+                        </div>
+                    </li>
+                    <li class="valor revelar">
+                        <span class="valor-icone" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="26" height="26"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M6 13h12l-1.5 7.5a1 1 0 0 1-1 .5h-7a1 1 0 0 1-1-.5zM8 13V9a4 4 0 0 1 8 0v4M12 3v2"/></svg>
+                        </span>
+                        <div>
+                            <h3>100% artesanal</h3>
+                            <p>Produção em pequenas quantidades, sem pressa e com qualidade.</p>
+                        </div>
+                    </li>
+                    <li class="valor revelar">
+                        <span class="valor-icone" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" width="26" height="26"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 8h16v12H4zM2 4h20v4H2zM12 4v16M12 4c-1.5-2.5-5-2.5-5 0M12 4c1.5-2.5 5-2.5 5 0"/></svg>
+                        </span>
+                        <div>
+                            <h3>Sob encomenda</h3>
+                            <p>Personalizamos para aniversários, casamentos e datas especiais.</p>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- ===== DEPOIMENTOS ===== -->
+            <!-- PREENCHER: use depoimentos REAIS de clientes (pode copiar de mensagens do WhatsApp ou comentários do Instagram, com autorização) -->
+            <section class="depoimentos" id="depoimentos" aria-labelledby="depoimentos-titulo">
+                <div class="secao-topo">
+                    <span class="sobretitulo revelar">Quem provou, aprovou</span>
+                    <h2 id="depoimentos-titulo" class="revelar">O que dizem nossos clientes</h2>
+                </div>
+
+                <div class="depoimentos-grade">
+                    <figure class="depoimento revelar">
+                        <span class="depoimento-estrelas" aria-label="5 estrelas">★★★★★</span>
+                        <blockquote>[Perfeito, o melhor pudim que já comi.]</blockquote>
+                        <figcaption>
+                            <strong>[Elias Clemente]</strong>
+                            <span>[Recife - Festa]]</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="depoimento revelar">
+                        <span class="depoimento-estrelas" aria-label="5 estrelas">★★★★★</span>
+                        <blockquote>[Nunca comi um pudim tão gostoso igual a esse.]</blockquote>
+                        <figcaption>
+                            <strong>[Anderson Willams]</strong>
+                            <span>[Recife - Lanche da Tarde]]</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="depoimento revelar">
+                        <span class="depoimento-estrelas" aria-label="5 estrelas">★★★★★</span>
+                        <blockquote>[O melhor pudim da região.]</blockquote>
+                        <figcaption>
+                            <strong>[Bruna Sena]</strong>
+                            <span>[Recife - Aniversário]]</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <!-- ===== PERGUNTAS FREQUENTES ===== -->
+            <!-- PREENCHER: confira as respostas com a empresa e troque o que estiver entre [colchetes] -->
+            <section class="duvidas" id="duvidas" aria-labelledby="duvidas-titulo">
+                <div class="secao-topo">
+                    <span class="sobretitulo revelar">Tire suas dúvidas</span>
+                    <h2 id="duvidas-titulo" class="revelar">Perguntas frequentes</h2>
+                </div>
+
+                <div class="duvidas-lista">
+                    <details class="duvida revelar">
+                        <summary>Com quanto tempo de antecedência devo encomendar?</summary>
+                        <p>Recomendamos fazer o pedido com pelo menos [1 - 2 dias] de antecedênia</p>
+                    </details>
+
+                    <details class="duvida revelar">
+                        <summary>Como devo conservar o pudim?</summary>
+                        <p>Mantenha sempre na geladeira. O pudim dura até [3 - 4 dias] refrigerado.</p>
+                    </details>
+
+                    
+                    <details class="duvida revelar">
+                        <summary>Quais são as formas de pagamento?</summary>
+                        <p>Aceitamos [Pix, dinheiro, cartão...]. O pagamento é combinado no momento da encomenda.</p>
+                    </details>
+                </div>
+            </section>
+
+            <!-- ===== RODAPÉ / CONTATO ===== -->
+            <!-- PREENCHER: troque tudo que está entre [colchetes] pelas informações reais da empresa -->
+            <footer class="rodape" id="contato">
+                <div class="rodape-grade">
+                    <div class="rodape-marca revelar">
+                        <span class="rodape-nome">Doce Maná</span>
+                        <p>Doçura que vem do céu.<br>Pudins e doces artesanais feitos sob encomenda.</p>
+                    </div>
+
+                    <div class="rodape-coluna revelar">
+                        <h3>Contato</h3>
+                        <ul>
+                            <li>
+                                <span class="rodape-rotulo">WhatsApp</span>
+                                <a href="https://wa.me/5581936183994" target="_blank" rel="noopener">(81) 93618-3994</a>
+                            </li>
+                            <li>
+                                <span class="rodape-rotulo">Instagram</span>
+                                <!-- PREENCHER: troque "seuperfil" pelo @ da empresa, sem o @ -->
+                                <a href="https://instagram.com/docemanarecife" target="_blank" rel="noopener">[@docemanarecife]</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="rodape-coluna revelar">
+                        <h3>Onde estamos</h3>
+                        <ul>
+                            <li>
+                                <span class="rodape-rotulo">Cidade</span>
+                                <span>[Recife – PE]</span>
+                            </li>
+                            <li>
+                                <span class="rodape-rotulo">E-mail</span>
+                                <a href="mailto:docemanarecife@gmail.com">docemanarecife@gmail.com</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="rodape-final">
+                    <p>© 2026 Doce Maná. Todos os direitos reservados.</p>
+                    <a href="#inicio" class="voltar-topo">Voltar ao topo ↑</a>
+                </div>
+            </footer>
+        </main>
+        <div class="faixa-lateral" aria-hidden="true"></div>
+    </div>
+    <script src="javascript/script.js"></script>
+</body>
+</html>
